@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Serve real files and directories normally.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Route clean page URLs such as /about through the PHP front controller.
+RewriteRule ^ index.php [L,QSA]

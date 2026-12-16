@@ -1,0 +1,28 @@
+
+> sai_prateek@1.0.0 dev
+> vite --host 127.0.0.1
+
+10:18:13 am [vite] (client) Re-optimizing dependencies because vite config has changed
+
+  VITE v8.3.8  ready in 2118 ms
+
+  ➜  Local:   http://127.0.0.1:5174/
+10:18:14 am [vite] (client) [optimizer] scanning dependencies...
+10:30:10 am [vite] vite.config.js changed, restarting server...
+10:30:11 am [vite] server restarted.
+1:19:53 pm [vite] (client) hmr update /src/css/app.css
+1:19:53 pm [vite] (client) hmr update /src/css/app.css
+1:19:54 pm [vite] (client) hmr update /src/css/app.css
+1:22:42 pm [vite] (client) hmr update /src/css/app.css
+1:22:42 pm [vite] (client) hmr update /src/css/app.css
+1:23:08 pm [vite] (client) hmr update /src/css/app.css
+1:25:24 pm [vite] (client) hmr update /src/css/app.css
+1:25:25 pm [vite] (client) hmr update /src/css/app.css
+1:25:25 pm [vite] (client) hmr update /src/css/app.css
+1:25:38 pm [vite] (client) hmr update /src/css/app.css
+1:26:41 pm [vite] (client) hmr update /src/css/app.css
+1:26:43 pm [vite] (client) hmr update /src/css/app.css
+1:26:45 pm [vite] (client) hmr update /src/css/app.css
+1:27:24 pm [vite] (client) hmr update /src/css/app.css
+1:30:00 pm [vite] (client) hmr update /src/css/app.css
+1:30:01 pm [vite] (client) page reload src/js/app.js

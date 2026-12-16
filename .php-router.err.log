@@ -1,0 +1,85 @@
+[Sat Dec  5 18:12:07 2026] PHP 8.0.30 Development Server (http://localhost:5173) started
+[Sat Dec  5 18:12:26 2026] [::1]:59735 Accepted
+[Sat Dec  5 18:12:26 2026] [::1]:59735 Closing
+[Sat Dec  5 18:12:26 2026] [::1]:59736 Accepted
+[Sat Dec  5 18:12:26 2026] [::1]:59736 Closing
+[Sat Dec  5 18:12:26 2026] [::1]:59737 Accepted
+[Sat Dec  5 18:12:26 2026] [::1]:59737 Closing
+[Sat Dec  5 18:12:26 2026] [::1]:59738 Accepted
+[Sat Dec  5 18:12:26 2026] [::1]:59738 Closing
+[Sat Dec  5 18:12:26 2026] [::1]:59739 Accepted
+[Sat Dec  5 18:12:26 2026] [::1]:59739 Closing
+[Sat Dec  5 18:12:26 2026] [::1]:59740 Accepted
+[Sat Dec  5 18:12:26 2026] [::1]:59740 Closing
+[Sat Dec  5 18:12:26 2026] [::1]:59741 Accepted
+[Sat Dec  5 18:12:26 2026] [::1]:59741 Closing
+[Sat Dec  5 18:12:26 2026] [::1]:53266 Accepted
+[Sat Dec  5 18:12:26 2026] [::1]:53266 Closing
+[Sat Dec  5 18:12:26 2026] [::1]:53267 Accepted
+[Sat Dec  5 18:12:26 2026] [::1]:53267 Closing
+[Sat Dec  5 18:12:26 2026] [::1]:53268 Accepted
+[Sat Dec  5 18:12:26 2026] [::1]:53268 Closing
+[Sat Dec  5 18:41:23 2026] [::1]:61529 Accepted
+[Sat Dec  5 18:41:23 2026] [::1]:51015 Accepted
+[Sat Dec  5 18:41:23 2026] [::1]:61529 Closing
+[Sat Dec  5 18:41:23 2026] [::1]:51015 [200]: GET /public/images/Sai_Prateek_logo.png
+[Sat Dec  5 18:41:23 2026] [::1]:52664 Accepted
+[Sat Dec  5 18:41:23 2026] [::1]:52770 Accepted
+[Sat Dec  5 18:41:23 2026] [::1]:52664 [200]: GET /public/images/home-hero-construction.png
+[Sat Dec  5 18:41:23 2026] [::1]:52770 [200]: GET /public/images/home-about-construction.png
+[Sat Dec  5 18:41:23 2026] [::1]:51015 Closing
+[Sat Dec  5 18:41:23 2026] [::1]:52664 Closing
+[Sat Dec  5 18:41:23 2026] [::1]:52770 Closing
+[Sat Dec  5 18:41:23 2026] [::1]:58137 Accepted
+[Sat Dec  5 18:41:23 2026] [::1]:59601 Accepted
+[Sat Dec  5 18:41:23 2026] [::1]:64400 Accepted
+[Sat Dec  5 18:41:23 2026] [::1]:59601 [200]: GET /public/images/rudrapur.png
+[Sat Dec  5 18:41:23 2026] [::1]:58137 [200]: GET /public/images/millenium_city.png
+[Sat Dec  5 18:41:23 2026] [::1]:64400 [200]: GET /public/images/farm_house.png
+[Sat Dec  5 18:41:23 2026] [::1]:64400 Closing
+[Sat Dec  5 18:41:23 2026] [::1]:59601 Closing
+[Sat Dec  5 18:41:23 2026] [::1]:58137 Closing
+[Sat Dec  5 18:41:23 2026] [::1]:54817 Accepted
+[Sat Dec  5 18:41:23 2026] [::1]:52537 Accepted
+[Sat Dec  5 18:41:23 2026] [::1]:54817 [200]: GET /public/images/banner.png
+[Sat Dec  5 18:41:23 2026] [::1]:52537 [200]: GET /public/images/about.jpg
+[Sat Dec  5 18:41:23 2026] [::1]:54447 Accepted
+[Sat Dec  5 18:41:23 2026] [::1]:54447 [200]: GET /public/images/footer-reference.png
+[Sat Dec  5 18:41:23 2026] [::1]:54447 Closing
+[Sat Dec  5 18:41:23 2026] [::1]:54817 Closing
+[Sat Dec  5 18:41:23 2026] [::1]:52537 Closing
+[Sat Dec  5 18:41:23 2026] [::1]:54302 Accepted
+[Sat Dec  5 18:41:23 2026] [::1]:54302 [200]: GET /public/images/team-ethan-carter.png
+[Sat Dec  5 18:41:23 2026] [::1]:54302 Closing
+[Sat Dec  5 18:41:29 2026] [::1]:51245 Accepted
+[Sat Dec  5 18:41:30 2026] [::1]:51245 Closing
+[Sat Dec  5 18:41:30 2026] [::1]:57735 Accepted
+[Sat Dec  5 18:41:30 2026] [::1]:54912 Accepted
+[Sat Dec  5 18:41:30 2026] [::1]:57735 [200]: GET /public/images/Sai_Prateek_logo.png
+[Sat Dec  5 18:41:30 2026] [::1]:64664 Accepted
+[Sat Dec  5 18:41:30 2026] [::1]:54912 [200]: GET /public/images/home-about-construction.png
+[Sat Dec  5 18:41:30 2026] [::1]:64664 [200]: GET /public/images/home-hero-construction.png
+[Sat Dec  5 18:41:30 2026] [::1]:57735 Closing
+[Sat Dec  5 18:41:30 2026] [::1]:64664 Closing
+[Sat Dec  5 18:41:30 2026] [::1]:54912 Closing
+[Sat Dec  5 18:41:30 2026] [::1]:52199 Accepted
+[Sat Dec  5 18:41:30 2026] [::1]:52199 [200]: GET /public/images/banner.png
+[Sat Dec  5 18:41:30 2026] [::1]:61583 Accepted
+[Sat Dec  5 18:41:30 2026] [::1]:60288 Accepted
+[Sat Dec  5 18:41:30 2026] [::1]:54359 Accepted
+[Sat Dec  5 18:41:30 2026] [::1]:61583 [200]: GET /public/images/rudrapur.png
+[Sat Dec  5 18:41:30 2026] [::1]:60288 [200]: GET /public/images/millenium_city.png
+[Sat Dec  5 18:41:30 2026] [::1]:54359 [200]: GET /public/images/farm_house.png
+[Sat Dec  5 18:41:30 2026] [::1]:53574 Accepted
+[Sat Dec  5 18:41:30 2026] [::1]:53815 Accepted
+[Sat Dec  5 18:41:30 2026] [::1]:53574 [200]: GET /public/images/about.jpg
+[Sat Dec  5 18:41:30 2026] [::1]:53815 [200]: GET /public/images/footer-reference.png
+[Sat Dec  5 18:41:30 2026] [::1]:53815 Closing
+[Sat Dec  5 18:41:30 2026] [::1]:52199 Closing
+[Sat Dec  5 18:41:30 2026] [::1]:54359 Closing
+[Sat Dec  5 18:41:30 2026] [::1]:60288 Closing
+[Sat Dec  5 18:41:30 2026] [::1]:61583 Closing
+[Sat Dec  5 18:41:30 2026] [::1]:53574 Closing
+[Sat Dec  5 18:41:35 2026] [::1]:54340 Accepted
+[Sat Dec  5 18:41:35 2026] [::1]:54340 [200]: GET /public/images/team-ethan-carter.png
+[Sat Dec  5 18:41:35 2026] [::1]:54340 Closing

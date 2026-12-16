@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sai Prateek Constructions">
+
+    <title>Home | Sai Prateek</title>
+
+            <script type="module" src="http://localhost:5173/@vite/client"></script>
+        <script type="module" src="http://localhost:5173/src/js/app.js"></script>
+    </head>
+
+<body id="top" class="min-h-screen bg-white font-sans text-slate-950 antialiased">
+    
+<header class="relative z-50 min-h-[86px] w-full border-b border-[#eeeeee] bg-white font-sans">
+    <div class="mx-auto flex h-[86px] w-[calc(100%-32px)] max-w-[1024px] items-center md:w-[calc(100%-40px)]">
+        <a
+            class="block h-[58px] w-[70px] shrink-0 overflow-hidden bg-[url('/public/images/sp-header-reference.png')] bg-no-repeat [background-position:-127px_-14px] [background-size:1280px_86px]"
+            href="/?page=home"
+            aria-label="Sai Prateek Constructions home"
+        ></a>
+
+        <button
+            class="ml-auto inline-flex min-h-11 min-w-[72px] items-center justify-center rounded-[5px] border border-[#ff8200] bg-white px-4 text-sm font-bold text-[#070b33] outline-none transition hover:bg-orange-50 focus-visible:ring-4 focus-visible:ring-orange-200 md:hidden"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+            data-menu-toggle
+        >
+            Menu
+        </button>
+
+        <nav
+            class="absolute left-0 right-0 top-[86px] hidden bg-white px-4 pb-[18px] pt-3 shadow-[0_14px_24px_rgba(7,11,51,0.1)] md:static md:ml-auto md:flex md:self-stretch md:bg-transparent md:p-0 md:shadow-none md:translate-x-1"
+            id="primary-navigation"
+            aria-label="Primary navigation"
+            data-primary-navigation
+        >
+            <ul class="m-0 block list-none p-0 md:flex md:self-stretch">
+                                                        <li class="block md:flex md:items-stretch">
+                        <a
+                            class="relative block px-2.5 py-3.5 text-[15px] leading-[1.2] text-[#070b33] no-underline outline-none transition-colors after:absolute after:bottom-1.5 after:left-2.5 after:h-px after:w-9 after:origin-center after:bg-[#ff7a00] after:transition-transform hover:text-[#ff7a00] hover:after:scale-x-100 focus-visible:text-[#ff7a00] focus-visible:ring-4 focus-visible:ring-orange-200 focus-visible:after:scale-x-100 md:flex md:items-center md:px-3.5 md:py-0 md:pt-px md:leading-none md:after:bottom-auto md:after:left-1/2 md:after:top-[15px] md:after:w-20 md:after:-translate-x-1/2 after:scale-x-100"
+                            href="/?page=home"
+                            aria-current="page"                        >
+                            Home                        </a>
+                    </li>
+                                                        <li class="block md:flex md:items-stretch">
+                        <a
+                            class="relative block px-2.5 py-3.5 text-[15px] leading-[1.2] text-[#070b33] no-underline outline-none transition-colors after:absolute after:bottom-1.5 after:left-2.5 after:h-px after:w-9 after:origin-center after:bg-[#ff7a00] after:transition-transform hover:text-[#ff7a00] hover:after:scale-x-100 focus-visible:text-[#ff7a00] focus-visible:ring-4 focus-visible:ring-orange-200 focus-visible:after:scale-x-100 md:flex md:items-center md:px-3.5 md:py-0 md:pt-px md:leading-none md:after:bottom-auto md:after:left-1/2 md:after:top-[15px] md:after:w-20 md:after:-translate-x-1/2 after:scale-x-0"
+                            href="/?page=about"
+                                                    >
+                            About Us                        </a>
+                    </li>
+                                                        <li class="block md:flex md:items-stretch">
+                        <a
+                            class="relative block px-2.5 py-3.5 text-[15px] leading-[1.2] text-[#070b33] no-underline outline-none transition-colors after:absolute after:bottom-1.5 after:left-2.5 after:h-px after:w-9 after:origin-center after:bg-[#ff7a00] after:transition-transform hover:text-[#ff7a00] hover:after:scale-x-100 focus-visible:text-[#ff7a00] focus-visible:ring-4 focus-visible:ring-orange-200 focus-visible:after:scale-x-100 md:flex md:items-center md:px-3.5 md:py-0 md:pt-px md:leading-none md:after:bottom-auto md:after:left-1/2 md:after:top-[15px] md:after:w-20 md:after:-translate-x-1/2 after:scale-x-0"
+                            href="/?page=services"
+                                                    >
+                            Services                        </a>
+                    </li>
+                                                        <li class="block md:flex md:items-stretch">
+                        <a
+                            class="relative block px-2.5 py-3.5 text-[15px] leading-[1.2] text-[#070b33] no-underline outline-none transition-colors after:absolute after:bottom-1.5 after:left-2.5 after:h-px after:w-9 after:origin-center after:bg-[#ff7a00] after:transition-transform hover:text-[#ff7a00] hover:after:scale-x-100 focus-visible:text-[#ff7a00] focus-visible:ring-4 focus-visible:ring-orange-200 focus-visible:after:scale-x-100 md:flex md:items-center md:px-3.5 md:py-0 md:pt-px md:leading-none md:after:bottom-auto md:after:left-1/2 md:after:top-[15px] md:after:w-20 md:after:-translate-x-1/2 after:scale-x-0"
+                            href="/?page=blogs"
+                                                    >
+                            Blogs                        </a>
+                    </li>
+                            </ul>
+
+            <a
+                class="mt-2 inline-flex h-[54px] w-full items-center justify-center rounded-[5px] bg-[#ff8200] text-lg font-bold leading-none text-white no-underline outline-none transition hover:-translate-y-px hover:bg-[#e97400] focus-visible:ring-4 focus-visible:ring-orange-200 md:ml-[17px] md:mt-4 md:w-[153px]"
+                href="/?page=contact"
+            >
+                Contact
+                <svg class="ml-[11px] h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9" />
+                </svg>
+            </a>
+        </nav>
+    </div>
+</header>
+
+<script>
+    (() => {
+        const script = document.currentScript;
+        const header = script?.previousElementSibling;
+        const toggle = header?.querySelector('[data-menu-toggle]');
+        const navigation = header?.querySelector('[data-primary-navigation]');
+
+        if (!toggle || !navigation) return;
+
+        toggle.addEventListener('click', () => {
+            const isOpen = navigation.classList.toggle('hidden') === false;
+            toggle.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        navigation.addEventListener('click', (event) => {
+            if (event.target.closest('a') && window.innerWidth < 768) {
+                navigation.classList.add('hidden');
+                toggle.setAttribute('aria-expanded', 'false');
+            }
+        });
+
+        window.addEventListener('resize', () => {
+            if (window.innerWidth >= 768) {
+                navigation.classList.add('hidden');
+                toggle.setAttribute('aria-expanded', 'false');
+            }
+        });
+    })();
+</script>
+
+    <main>
+                    <section class="relative min-h-[720px] overflow-hidden bg-black bg-[url('/public/images/home-hero-construction.png')] bg-cover bg-center font-sans text-white md:h-[720px]">
+    <div class="absolute inset-0 bg-black/60" aria-hidden="true"></div>
+
+    <div class="pointer-events-none absolute inset-0 hidden md:block" aria-hidden="true">
+        <span class="absolute left-0 right-0 top-[10px] h-px bg-white/90"></span>
+        <span class="absolute bottom-[128px] left-[52.1%] top-[10px] w-px bg-white/90"></span>
+        <span class="absolute bottom-[128px] left-[76%] top-[10px] w-px bg-white/90"></span>
+        <span class="absolute left-0 right-0 top-[37.8%] h-px bg-white/90"></span>
+        <span class="absolute left-0 right-0 top-[64.3%] h-px bg-white/90"></span>
+    </div>
+
+    <div class="relative z-10 mx-auto w-[calc(100%-40px)] max-w-[920px] pt-[19px] max-md:pt-16">
+        <div class="max-w-[330px]">
+            <h1 class="m-0 text-[38px] font-extrabold leading-[1.14] tracking-[-1.2px] text-white max-sm:text-[34px]">
+                Building Strong<br>
+                Foundations<br>
+                for Modern Living
+            </h1>
+
+            <p class="mb-0 mt-3 text-[15px] font-semibold leading-[1.1] text-white">
+                We build functional, aesthetic spaces for<br class="max-sm:hidden">
+                offices, retail, and business environments.
+            </p>
+
+            <a class="mt-[10px] inline-flex h-[55px] w-[193px] items-center justify-center rounded-[5px] bg-[#ff8200] text-lg font-bold leading-none text-white no-underline outline-none transition hover:-translate-y-px hover:bg-[#e97400] focus-visible:ring-4 focus-visible:ring-orange-300/50" href="/?page=contact">
+                Get In Touch
+                <svg class="ml-3 h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9" />
+                </svg>
+            </a>
+        </div>
+    </div>
+
+    <aside class="absolute bottom-8 left-5 right-5 z-10 bg-[#ff8200] p-6 text-white md:bottom-auto md:left-[52.1%] md:right-auto md:top-[37.8%] md:h-[26.5%] md:w-[23.9%] md:px-3 md:py-[10px]" aria-label="Company experience">
+        <p class="m-0 text-[42px] font-bold leading-none">35+</p>
+        <h2 class="mb-0 mt-[14px] text-2xl font-bold leading-none">Years OF Experience</h2>
+        <p class="mb-0 mt-4 max-w-[282px] text-[17px] font-normal leading-[1.15]">
+            Delivering quality construction with<br class="hidden lg:block">
+            proven industry expertise
+        </p>
+    </aside>
+</section>
+
+<section class="bg-white font-sans text-[#111827]" aria-labelledby="home-about-heading">
+    <div class="mx-auto grid min-h-[536px] w-full max-w-[1280px] content-start gap-10 px-5 py-16 lg:grid-cols-[360px_minmax(0,1fr)] lg:gap-[30px] lg:px-[120px] lg:py-0">
+        <div class="lg:pt-[50px]">
+            <span class="block h-[30px] w-1 bg-[#ff8200]" aria-hidden="true"></span>
+
+            <img
+                class="mt-[15px] h-[390px] w-full object-cover object-center lg:w-[360px]"
+                src="/public/images/home-about-construction.png"
+                alt="Multi-storey building under construction beside a tower crane at sunset"
+                width="360"
+                height="390"
+                loading="lazy"
+            >
+        </div>
+
+        <div class="flex max-w-[600px] flex-col justify-center pb-16 lg:min-h-[536px] lg:pb-0 lg:pl-0">
+            <p class="m-0 text-[15px] font-bold uppercase tracking-[0.2em] text-[#ff8200]">About Sai Prateek</p>
+
+            <h2 id="home-about-heading" class="mb-0 mt-3 max-w-[580px] text-[38px] font-extrabold leading-[1.1] tracking-[-0.9px] text-[#070b33] sm:text-[44px]">
+                Building Spaces That Stand the Test of Time
+            </h2>
+
+            <p class="mb-0 mt-5 max-w-[580px] text-[18px] leading-[1.6] text-[#4b5563]">
+                Sai Prateek Constructions creates dependable residential and commercial spaces through thoughtful planning, quality materials, and disciplined execution.
+            </p>
+
+            <a class="mt-7 inline-flex h-[55px] w-[164px] items-center justify-center rounded-[3px] bg-[#ff8200] text-lg font-bold leading-none text-white no-underline outline-none transition hover:-translate-y-px hover:bg-[#e97400] focus-visible:ring-4 focus-visible:ring-orange-200" href="/?page=about">
+                About Us
+                <svg class="ml-3 h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9" />
+                </svg>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<section id="services" class="min-h-[849px] bg-black px-5 pb-[58px] pt-[58px] font-sans text-white max-sm:px-4 max-sm:py-14 lg:px-[120px]" aria-labelledby="home-services-heading">
+    <div class="mx-auto w-full max-w-[1040px]">
+        <div class="text-center">
+            <p class="inline-flex items-center border-l-[5px] border-[#ff8200] pl-[11px] font-serif text-[17px] font-bold leading-[30px] text-white">
+                Our Services
+            </p>
+        </div>
+
+        <h2 id="home-services-heading" class="mx-auto mb-0 mt-[28px] max-w-[520px] text-center text-[34px] font-extrabold leading-[1.14] tracking-[-0.8px] text-white max-sm:text-[28px]">
+            Quality Construction<br>
+            Solutions Provided
+        </h2>
+
+        <div id="services-grid" class="mt-[32px] grid grid-cols-1 gap-px bg-[#d8d8d8] p-px sm:grid-cols-2 lg:grid-cols-3" role="list">
+                            <article class="min-h-[246px] bg-black px-[10px] pb-6 pt-[15px] transition-colors hover:bg-[#080808] focus-within:bg-[#080808]" role="listitem">
+                    <img
+                        class="h-[35px] w-[35px]"
+                        src="/public/images/service-hardhat-icon.png"
+                        alt=""
+                        width="35"
+                        height="35"
+                        loading="lazy"
+                        aria-hidden="true"
+                    >
+
+                    <h3 class="mb-0 mt-[28px] max-w-[220px] text-[26px] font-bold leading-[1.12] tracking-[-0.45px] text-white">
+                        General Contracting                    </h3>
+
+                    <p class="mb-0 mt-[19px] max-w-[270px] text-[17px] font-normal leading-[1.12] text-[#f2f2f2]">
+                        Delivering complete contracting service with expert oversite.                    </p>
+                </article>
+                            <article class="min-h-[246px] bg-black px-[10px] pb-6 pt-[15px] transition-colors hover:bg-[#080808] focus-within:bg-[#080808]" role="listitem">
+                    <img
+                        class="h-[35px] w-[35px]"
+                        src="/public/images/service-hardhat-icon.png"
+                        alt=""
+                        width="35"
+                        height="35"
+                        loading="lazy"
+                        aria-hidden="true"
+                    >
+
+                    <h3 class="mb-0 mt-[28px] max-w-[220px] text-[26px] font-bold leading-[1.12] tracking-[-0.45px] text-white">
+                        General Contracting                    </h3>
+
+                    <p class="mb-0 mt-[19px] max-w-[270px] text-[17px] font-normal leading-[1.12] text-[#f2f2f2]">
+                        Delivering complete contracting service with expert oversite.                    </p>
+                </article>
+                            <article class="min-h-[246px] bg-black px-[10px] pb-6 pt-[15px] transition-colors hover:bg-[#080808] focus-within:bg-[#080808]" role="listitem">
+                    <img
+                        class="h-[35px] w-[35px]"
+                        src="/public/images/service-hardhat-icon.png"
+                        alt=""
+                        width="35"
+                        height="35"
+                        loading="lazy"
+                        aria-hidden="true"
+                    >
+
+                    <h3 class="mb-0 mt-[28px] max-w-[220px] text-[26px] font-bold leading-[1.12] tracking-[-0.45px] text-white">
+                        General Contracting                    </h3>
+
+                    <p class="mb-0 mt-[19px] max-w-[270px] text-[17px] font-normal leading-[1.12] text-[#f2f2f2]">
+                        Delivering complete contracting service with expert oversite.                    </p>
+                </article>
+                            <article class="min-h-[246px] bg-black px-[10px] pb-6 pt-[15px] transition-colors hover:bg-[#080808] focus-within:bg-[#080808]" role="listitem">
+                    <img
+                        class="h-[35px] w-[35px]"
+                        src="/public/images/service-hardhat-icon.png"
+                        alt=""
+                        width="35"
+                        height="35"
+                        loading="lazy"
+                        aria-hidden="true"
+                    >
+
+                    <h3 class="mb-0 mt-[28px] max-w-[220px] text-[26px] font-bold leading-[1.12] tracking-[-0.45px] text-white">
+                        General Contracting                    </h3>
+
+                    <p class="mb-0 mt-[19px] max-w-[270px] text-[17px] font-normal leading-[1.12] text-[#f2f2f2]">
+                        Delivering complete contracting service with expert oversite.                    </p>
+                </article>
+                            <article class="min-h-[246px] bg-black px-[10px] pb-6 pt-[15px] transition-colors hover:bg-[#080808] focus-within:bg-[#080808]" role="listitem">
+                    <img
+                        class="h-[35px] w-[35px]"
+                        src="/public/images/service-hardhat-icon.png"
+                        alt=""
+                        width="35"
+                        height="35"
+                        loading="lazy"
+                        aria-hidden="true"
+                    >
+
+                    <h3 class="mb-0 mt-[28px] max-w-[220px] text-[26px] font-bold leading-[1.12] tracking-[-0.45px] text-white">
+                        General Contracting                    </h3>
+
+                    <p class="mb-0 mt-[19px] max-w-[270px] text-[17px] font-normal leading-[1.12] text-[#f2f2f2]">
+                        Delivering complete contracting service with expert oversite.                    </p>
+                </article>
+                            <article class="min-h-[246px] bg-black px-[10px] pb-6 pt-[15px] transition-colors hover:bg-[#080808] focus-within:bg-[#080808]" role="listitem">
+                    <img
+                        class="h-[35px] w-[35px]"
+                        src="/public/images/service-hardhat-icon.png"
+                        alt=""
+                        width="35"
+                        height="35"
+                        loading="lazy"
+                        aria-hidden="true"
+                    >
+
+                    <h3 class="mb-0 mt-[28px] max-w-[220px] text-[26px] font-bold leading-[1.12] tracking-[-0.45px] text-white">
+                        General Contracting                    </h3>
+
+                    <p class="mb-0 mt-[19px] max-w-[270px] text-[17px] font-normal leading-[1.12] text-[#f2f2f2]">
+                        Delivering complete contracting service with expert oversite.                    </p>
+                </article>
+                    </div>
+
+        <p class="mb-0 mt-[49px] text-center text-[16px] leading-[1.35] text-[#f1f1f1] max-sm:flex max-sm:flex-col max-sm:items-center max-sm:gap-1">
+            Discover top-tier construction services.
+            <a class="text-[#ff8200] underline decoration-[#ff8200] underline-offset-2 transition-colors hover:text-[#ff9f3b] focus-visible:rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff8200]" href="/?page=home#services-grid">
+                View all services
+            </a>
+        </p>
+    </div>
+</section>
+
+<section class="w-full bg-white font-[Inter,sans-serif]">
+  <div class="mx-auto max-w-[1280px] px-4 md:px-[120px]">
+
+    <!-- Heading -->
+    <div class="flex flex-col items-center pt-[64px] pb-[28px] text-center">
+      <div class="flex items-center gap-2">
+        <span class="h-[30px] w-[6px] bg-[#F5820A]"></span>
+        <span class="font-serif text-[16px] font-bold text-black">Our Projects</span>
+      </div>
+      <h2 class="mt-5 max-w-[420px] text-[32px] font-bold leading-[39px] text-black">
+        Exceptional Work, Proven Results
+      </h2>
+    </div>
+
+    <!-- Project 1 -->
+    <div class="border-t border-[#C4C4C4] py-[44px]">
+      <div class="flex flex-col items-center gap-8 md:flex-row md:gap-0">
+        <div class="w-full md:w-1/2 md:px-[38px]">
+          <span class="font-serif text-[15px] font-bold text-[#F5820A]">Residential</span>
+          <h3 class="mt-9 text-[32px] font-bold leading-[39px] text-black">Emerald Hills<br />Residence</h3>
+          <p class="mt-4 max-w-[430px] text-[16px] leading-[19px] text-black">
+            A modern luxury residence designed with open living spaces, natural lighting, and elegant finishes to enhance comfort and contemporary family living.
+          </p>
+          <a href="#" class="mt-[50px] inline-flex h-[54px] items-center gap-3 rounded-[3px] bg-[#F5820A] px-6 text-[18px] font-semibold uppercase text-white transition hover:bg-[#d96f05]">
+            View Project <span>&rarr;</span>
+          </a>
+        </div>
+        <div class="w-full md:w-1/2">
+          <img src="your-image.jpg" alt="Emerald Hills Residence" class="h-[326px] w-full max-w-[492px] object-cover" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 2 (reversed) -->
+    <div class="border-t border-[#C4C4C4] py-[44px]">
+      <div class="flex flex-col items-center gap-8 md:flex-row-reverse md:gap-0">
+        <div class="w-full md:w-1/2 md:px-[38px]">
+          <span class="font-serif text-[15px] font-bold text-[#F5820A]">Residential</span>
+          <h3 class="mt-9 text-[32px] font-bold leading-[39px] text-black">Emerald Hills<br />Residence</h3>
+          <p class="mt-4 max-w-[430px] text-[16px] leading-[19px] text-black">
+            A modern luxury residence designed with open living spaces, natural lighting, and elegant finishes to enhance comfort and contemporary family living.
+          </p>
+          <a href="#" class="mt-[50px] inline-flex h-[54px] items-center gap-3 rounded-[3px] bg-[#F5820A] px-6 text-[18px] font-semibold uppercase text-white transition hover:bg-[#d96f05]">
+            View Project <span>&rarr;</span>
+          </a>
+        </div>
+        <div class="w-full md:w-1/2 md:pl-[28px]">
+          <img src="your-image.jpg" alt="Emerald Hills Residence" class="h-[326px] w-full max-w-[492px] object-cover" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="border-y border-[#C4C4C4] py-[44px]">
+      <div class="flex flex-col items-center gap-8 md:flex-row md:gap-0">
+        <div class="w-full md:w-1/2 md:px-[38px]">
+          <span class="font-serif text-[15px] font-bold text-[#F5820A]">Residential</span>
+          <h3 class="mt-9 text-[32px] font-bold leading-[39px] text-black">Emerald Hills<br />Residence</h3>
+          <p class="mt-4 max-w-[430px] text-[16px] leading-[19px] text-black">
+            A modern luxury residence designed with open living spaces, natural lighting, and elegant finishes to enhance comfort and contemporary family living.
+          </p>
+          <a href="#" class="mt-[50px] inline-flex h-[54px] items-center gap-3 rounded-[3px] bg-[#F5820A] px-6 text-[18px] font-semibold uppercase text-white transition hover:bg-[#d96f05]">
+            View Project <span>&rarr;</span>
+          </a>
+        </div>
+        <div class="w-full md:w-1/2">
+          <img src="your-image.jpg" alt="Emerald Hills Residence" class="h-[326px] w-full max-w-[492px] object-cover" />
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>            </main>
+
+    <footer class="relative min-h-[439px] w-full bg-black pb-[61px] pt-[83px] font-sans text-[#f7f7f7] max-lg:py-16 max-sm:py-12">
+    <div class="mx-auto w-[calc(100%-40px)] max-w-[938px] max-sm:w-[calc(100%-32px)]">
+        <div class="grid grid-cols-1 gap-y-11 lg:grid-cols-[310px_1fr] lg:gap-x-[41px]">
+            <section aria-label="Sai Prateek company details">
+                <a
+                    class="block h-[75px] w-[120px] overflow-hidden bg-[url('/public/images/footer-reference.png')] bg-no-repeat [background-position:-171px_-83px] [background-size:1280px_439px] max-lg:[background-position:-181px_-83px]"
+                    href="/?page=home"
+                    aria-label="Sai Prateek Constructions home"
+                ></a>
+
+                <p class="ml-[9px] mt-[18px] max-w-[245px] text-[15px] font-normal leading-[1.2] tracking-[1.35px] text-[#f3f3f3]">
+                    We starting innovation and<br>
+                    innovative projects for you.
+                </p>
+
+                <address class="not-italic">
+                    <ul class="ml-2 mt-[22px] grid list-none gap-[7px] p-0">
+                        <li>
+                            <a class="flex items-start text-[15px] leading-[1.15] text-[#f4f4f4] no-underline transition-colors hover:text-[#ff8200] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-orange-400/40" href="tel:+917809433900">
+                                <svg class="mr-2 mt-px h-4 w-4 shrink-0 text-[#ff8200]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path fill-rule="evenodd" d="M1.5 4.5A3 3 0 0 1 4.5 1.5h1.372c.86 0 1.61.586 1.819 1.42l.712 2.85a1.875 1.875 0 0 1-.694 1.94l-1.293.97a11.04 11.04 0 0 0 4.904 4.904l.97-1.293a1.875 1.875 0 0 1 1.94-.694l2.85.712a1.875 1.875 0 0 1 1.42 1.819V15.5a3 3 0 0 1-3 3h-.75C7.432 18.5 1.5 12.568 1.5 5.25V4.5Z" clip-rule="evenodd" />
+                                </svg>
+                                <span>+91 7809433900</span>
+                            </a>
+                        </li>
+
+                        <li class="flex items-start text-[14.5px] leading-[1.15] text-[#f4f4f4]">
+                            <svg class="mr-2 mt-px h-4 w-4 shrink-0 text-[#ff8200]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M11.54 22.35a.75.75 0 0 0 .92 0c1.8-1.4 7.04-5.9 7.04-11.1a7.5 7.5 0 1 0-15 0c0 5.2 5.24 9.7 7.04 11.1ZM12 14.25a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" clip-rule="evenodd" />
+                            </svg>
+                            <span>Plot No.167, Saheed Nagar Bhubaneswar,<br>Odisha 751007, India.</span>
+                        </li>
+
+                        <li>
+                            <a class="flex items-start text-[15px] leading-[1.15] text-[#f4f4f4] no-underline transition-colors hover:text-[#ff8200] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-orange-400/40" href="mailto:info@maisontechnology.com">
+                                <svg class="mr-2 mt-px h-4 w-4 shrink-0 text-[#ff8200]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M1.5 6.75A2.25 2.25 0 0 1 3.75 4.5h16.5a2.25 2.25 0 0 1 2.25 2.25v.638l-9.72 5.832a1.5 1.5 0 0 1-1.56 0L1.5 7.388V6.75Z" />
+                                    <path d="M1.5 9.137V17.25a2.25 2.25 0 0 0 2.25 2.25h16.5a2.25 2.25 0 0 0 2.25-2.25V9.137l-8.948 5.369a3 3 0 0 1-3.104 0L1.5 9.137Z" />
+                                </svg>
+                                <span>info@maisontechnology.com</span>
+                            </a>
+                        </li>
+                    </ul>
+                </address>
+            </section>
+
+            <div>
+                <section class="flex h-auto flex-col items-start gap-[22px] border-b border-[#969696] pb-6 sm:h-[75px] sm:flex-row sm:justify-between sm:gap-0 sm:pb-0 lg:px-[31px] lg:pl-[10px] lg:pt-[3px]" aria-labelledby="footer-cta-title">
+                    <h2 class="m-0 mt-[3px] max-w-[220px] text-xl font-bold leading-[1.18] text-white" id="footer-cta-title">
+                        Ready to start your<br>next project?
+                    </h2>
+
+                    <a class="inline-flex h-[55px] w-full items-center justify-center rounded-[5px] bg-[#ff8200] text-lg font-bold leading-none text-white no-underline outline-none transition hover:-translate-y-px hover:bg-[#e97400] focus-visible:ring-4 focus-visible:ring-orange-400/40 sm:w-[184px]" href="/?page=contact">
+                        Get Started
+                        <svg class="ml-3.5 h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5" />
+                        </svg>
+                    </a>
+                </section>
+
+                <nav class="grid grid-cols-1 gap-[28px] pt-[25px] sm:grid-cols-3 sm:gap-[30px] sm:pl-4 sm:pr-[15px] lg:grid-cols-[repeat(3,151px)]" aria-label="Footer navigation">
+                    <section>
+                        <h2 class="mb-3 mt-0 text-[17px] font-bold leading-[1.2] text-white">Company</h2>
+                        <ul class="m-0 grid list-none gap-2.5 p-0">
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/?page=about">About Us</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/?page=career">Career</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/?page=contact">Contact Us</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/?page=terms">Terms &amp; Conditions</a></li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2 class="mb-3 mt-0 text-[17px] font-bold leading-[1.2] text-white">Company</h2>
+                        <ul class="m-0 grid list-none gap-2.5 p-0">
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/?page=about">About Us</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/?page=career">Career</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/?page=contact">Contact Us</a></li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2 class="mb-3 mt-0 text-[17px] font-bold leading-[1.2] text-white">Company</h2>
+                        <ul class="m-0 grid list-none gap-2.5 p-0">
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/?page=about">About Us</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/?page=career">Career</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/?page=contact">Contact Us</a></li>
+                        </ul>
+                    </section>
+                </nav>
+            </div>
+        </div>
+
+        <div class="mt-12 flex min-h-[22px] flex-col items-start gap-[22px] lg:mt-[38px] lg:flex-row lg:items-center lg:gap-0">
+            <p class="m-0 text-[15px] font-semibold leading-[1.3] lg:w-[370px] lg:translate-x-[3px]">
+                All rights reserved 2026 &copy; Maison Technology
+            </p>
+
+            <div class="flex w-[86px] items-center justify-between lg:ml-[38px]" aria-label="Social media links">
+                <a class="inline-flex items-center justify-center text-[#f5f5f5] transition hover:-translate-y-px hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="#" aria-label="Facebook">
+                    <svg class="h-[19px] w-[19px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M13.5 22v-8h2.8l.42-3H13.5V9.08c0-.87.24-1.46 1.5-1.46h1.6V4.94a21.8 21.8 0 0 0-2.33-.12c-2.3 0-3.88 1.4-3.88 3.98V11H7.8v3h2.59v8h3.11Z" />
+                    </svg>
+                </a>
+                <a class="inline-flex items-center justify-center text-[#f5f5f5] transition hover:-translate-y-px hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="#" aria-label="Instagram">
+                    <svg class="h-[19px] w-[19px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                        <rect x="3" y="3" width="18" height="18" rx="5" />
+                        <circle cx="12" cy="12" r="4" />
+                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                    </svg>
+                </a>
+                <a class="inline-flex items-center justify-center text-[#f5f5f5] transition hover:-translate-y-px hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="#" aria-label="LinkedIn">
+                    <svg class="h-[19px] w-[19px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                        <path stroke-linecap="round" d="M8 10v7m0-10v.01M12 17v-4a3 3 0 0 1 6 0v4m-6 0v-7" />
+                    </svg>
+                </a>
+            </div>
+
+            <nav class="flex flex-wrap items-center gap-y-2 lg:ml-[71px] lg:flex-nowrap" aria-label="Legal links">
+                <a class="text-sm leading-[1.3] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/?page=privacy">Privacy Cookie Policy</a>
+                <span class="mx-1 text-white" aria-hidden="true">|</span>
+                <a class="text-sm leading-[1.3] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/?page=terms">Terms &amp; Condition</a>
+                <span class="mx-1 text-white" aria-hidden="true">|</span>
+                <a class="text-sm leading-[1.3] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/?page=license">License</a>
+            </nav>
+        </div>
+    </div>
+
+    <a
+        class="absolute bottom-[54px] right-[30px] inline-flex h-12 w-12 items-center justify-center border border-[#ff8200] text-[#ff8200] no-underline transition-colors hover:bg-[#ff8200] hover:text-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-orange-400/40 max-lg:static max-lg:mx-auto max-lg:mt-10"
+        href="#top"
+        aria-label="Back to top"
+        title="Back to top"
+    >
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" aria-hidden="true">
+            <path stroke-linecap="square" stroke-linejoin="miter" d="m6 15 6-6 6 6" />
+        </svg>
+    </a>
+</footer>
+</body>
+</html>

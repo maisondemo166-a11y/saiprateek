@@ -1,0 +1,38 @@
+{
+  "public/images/banner.png": {
+    "file": "assets/banner-CAK0Fjlk.png",
+    "src": "public/images/banner.png"
+  },
+  "public/images/footer-reference.png": {
+    "file": "assets/footer-reference-D42w_4dw.png",
+    "src": "public/images/footer-reference.png"
+  },
+  "public/images/home-about-construction.png": {
+    "file": "assets/home-about-construction-CI-Mrqz8.png",
+    "src": "public/images/home-about-construction.png"
+  },
+  "public/images/home-hero-construction.png": {
+    "file": "assets/home-hero-construction-sbrnkzAV.png",
+    "src": "public/images/home-hero-construction.png"
+  },
+  "public/images/sp-header-reference.png": {
+    "file": "assets/sp-header-reference-B0_HmTkv.png",
+    "src": "public/images/sp-header-reference.png"
+  },
+  "src/js/app.js": {
+    "file": "assets/app-v48HJRTZ.js",
+    "name": "app",
+    "src": "src/js/app.js",
+    "isEntry": true,
+    "css": [
+      "assets/app-CI8q8lXv.css"
+    ],
+    "assets": [
+      "assets/banner-CAK0Fjlk.png",
+      "assets/footer-reference-D42w_4dw.png",
+      "assets/home-about-construction-CI-Mrqz8.png",
+      "assets/home-hero-construction-sbrnkzAV.png",
+      "assets/sp-header-reference-B0_HmTkv.png"
+    ]
+  }
+}
