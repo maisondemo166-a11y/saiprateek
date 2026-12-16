@@ -3,10 +3,19 @@
         <div class="grid grid-cols-1 gap-y-11 lg:grid-cols-[310px_1fr] lg:gap-x-[41px]">
             <section aria-label="Sai Prateek company details">
                 <a
-                    class="block h-[75px] w-[120px] overflow-hidden bg-[url('/public/images/footer-reference.png')] bg-no-repeat [background-position:-171px_-83px] [background-size:1280px_439px] max-lg:[background-position:-181px_-83px]"
+                    class="flex h-[90px] w-[130px] items-center justify-center rounded-md bg-white"
                     href="/home"
                     aria-label="Sai Prateek Constructions home"
-                ></a>
+                >
+                    <img
+                        class="h-[90px] w-[90px] object-contain"
+                        src="/src/images/Sai_Prateek_Construction_LOGO.png"
+                        alt="Sai Prateek Constructions"
+                        width="84"
+                        height="84"
+                        loading="lazy"
+                    >
+                </a>
 
                 <p class="ml-[9px] mt-[18px] max-w-[245px] text-[15px] font-normal leading-[1.2] tracking-[1.35px] text-[#f3f3f3]">
                     170+ projects completed through<br>
@@ -63,28 +72,28 @@
                         <h2 class="mb-3 mt-0 text-[17px] font-bold leading-[1.2] text-white">Company</h2>
                         <ul class="m-0 grid list-none gap-2.5 p-0">
                             <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/about">About Us</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/career">Career</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/contact">Contact Us</a></li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2 class="mb-3 mt-0 text-[17px] font-bold leading-[1.2] text-white">Explore</h2>
+                        <ul class="m-0 grid list-none gap-2.5 p-0">
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/services">Services</a></li>
                             <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/projects">Projects</a></li>
-                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/career">Career</a></li>
-                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/contact">Contact Us</a></li>
-                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/terms">Terms &amp; Conditions</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/property">Properties</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/gallery">Gallery</a></li>
                         </ul>
                     </section>
 
                     <section>
-                        <h2 class="mb-3 mt-0 text-[17px] font-bold leading-[1.2] text-white">Company</h2>
+                        <h2 class="mb-3 mt-0 text-[17px] font-bold leading-[1.2] text-white">Information</h2>
                         <ul class="m-0 grid list-none gap-2.5 p-0">
-                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/about">About Us</a></li>
-                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/career">Career</a></li>
-                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/contact">Contact Us</a></li>
-                        </ul>
-                    </section>
-
-                    <section>
-                        <h2 class="mb-3 mt-0 text-[17px] font-bold leading-[1.2] text-white">Company</h2>
-                        <ul class="m-0 grid list-none gap-2.5 p-0">
-                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/about">About Us</a></li>
-                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/career">Career</a></li>
-                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/contact">Contact Us</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/blogs">Blogs</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/privacy">Privacy Policy</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/terms">Terms</a></li>
+                            <li><a class="whitespace-nowrap text-[15px] leading-[1.2] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/license">Compliance</a></li>
                         </ul>
                     </section>
                 </nav>
@@ -96,33 +105,14 @@
                 All rights reserved <?= date('Y') ?> &copy; Sai Prateek Constructions.
             </p>
 
-            <div class="flex w-[86px] items-center justify-between lg:ml-[38px]" aria-label="Social media links">
-                <a class="inline-flex items-center justify-center text-[#f5f5f5] transition hover:-translate-y-px hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="#" aria-label="Facebook">
-                    <svg class="h-[19px] w-[19px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M13.5 22v-8h2.8l.42-3H13.5V9.08c0-.87.24-1.46 1.5-1.46h1.6V4.94a21.8 21.8 0 0 0-2.33-.12c-2.3 0-3.88 1.4-3.88 3.98V11H7.8v3h2.59v8h3.11Z" />
-                    </svg>
-                </a>
-                <a class="inline-flex items-center justify-center text-[#f5f5f5] transition hover:-translate-y-px hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="#" aria-label="Instagram">
-                    <svg class="h-[19px] w-[19px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                        <rect x="3" y="3" width="18" height="18" rx="5" />
-                        <circle cx="12" cy="12" r="4" />
-                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-                    </svg>
-                </a>
-                <a class="inline-flex items-center justify-center text-[#f5f5f5] transition hover:-translate-y-px hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="#" aria-label="LinkedIn">
-                    <svg class="h-[19px] w-[19px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <rect x="3" y="3" width="18" height="18" rx="2" />
-                        <path stroke-linecap="round" d="M8 10v7m0-10v.01M12 17v-4a3 3 0 0 1 6 0v4m-6 0v-7" />
-                    </svg>
-                </a>
-            </div>
+            <a class="text-sm text-[#ededed] no-underline transition hover:text-[#ff8200] lg:ml-[38px]" href="mailto:saiprateekconstructions@gmail.com">Email our team</a>
 
-            <nav class="flex flex-wrap items-center gap-y-2 lg:ml-[71px] lg:flex-nowrap" aria-label="Legal links">
-                <a class="text-sm leading-[1.3] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/privacy">Privacy Cookie Policy</a>
+            <nav class="flex flex-wrap items-center gap-y-2 lg:ml-auto lg:flex-nowrap" aria-label="Legal links">
+                <a class="text-sm leading-[1.3] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/privacy">Privacy Policy</a>
                 <span class="mx-1 text-white" aria-hidden="true">|</span>
-                <a class="text-sm leading-[1.3] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/terms">Terms &amp; Condition</a>
+                <a class="text-sm leading-[1.3] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/terms">Terms &amp; Conditions</a>
                 <span class="mx-1 text-white" aria-hidden="true">|</span>
-                <a class="text-sm leading-[1.3] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/license">License</a>
+                <a class="text-sm leading-[1.3] tracking-[1.3px] text-[#ededed] no-underline transition-colors hover:text-[#ff8200] focus-visible:text-[#ff8200] focus-visible:outline-none" href="/license">Compliance</a>
             </nav>
         </div>
     </div>

@@ -20,12 +20,12 @@
     "src": "public/images/sp-header-reference.png"
   },
   "src/js/app.js": {
-    "file": "assets/app-v48HJRTZ.js",
+    "file": "assets/app-DYWfk_lB.js",
     "name": "app",
     "src": "src/js/app.js",
     "isEntry": true,
     "css": [
-      "assets/app-CI8q8lXv.css"
+      "assets/app-C9UmsyTo.css"
     ],
     "assets": [
       "assets/banner-CAK0Fjlk.png",

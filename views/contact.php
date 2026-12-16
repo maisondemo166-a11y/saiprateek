@@ -26,9 +26,14 @@ if (isset($_SERVER['SCRIPT_FILENAME']) && realpath($_SERVER['SCRIPT_FILENAME']) 
 
     <!-- Form card -->
     <form
-    action="backend/contact_submit.php"
+    action="/backend/contact_submit.php"
     method="POST"
+    data-contact-form
     class="mt-[22px] w-full border border-gray-400 rounded-[22px] px-[37px] pt-[54px] pb-[44px] max-sm:px-5 max-sm:pt-8 max-sm:pb-8">
+
+    <div class="hidden" aria-hidden="true">
+        <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+    </div>
 
     <!-- Row 1 -->
     <div class="grid grid-cols-2 gap-x-[20px] max-md:grid-cols-1 max-md:gap-y-5">
@@ -174,6 +179,7 @@ if (isset($_SERVER['SCRIPT_FILENAME']) && realpath($_SERVER['SCRIPT_FILENAME']) 
     <!-- Submit -->
     <button
         type="submit"
+        data-contact-submit
         class="mt-[30px] w-full h-[54px] bg-[#f58208] hover:bg-[#dd7406] text-white font-semibold text-lg rounded-[4px] inline-flex items-center justify-center gap-2 transition">
 
         Send Message
@@ -191,6 +197,8 @@ if (isset($_SERVER['SCRIPT_FILENAME']) && realpath($_SERVER['SCRIPT_FILENAME']) 
     <p class="mt-[30px] text-center text-[#333] text-lg">
         Required field*
     </p>
+
+    <p class="mt-4 hidden rounded-lg px-4 py-3 text-center text-base font-semibold" role="status" data-contact-status></p>
 
 </form>
 

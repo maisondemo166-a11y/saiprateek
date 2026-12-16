@@ -1,10 +1,32 @@
 <?php
+declare(strict_types=1);
 
-require_once __DIR__ . '/../config/connection.php';
+header('X-Content-Type-Options: nosniff');
+
+$wantsJson = str_contains($_SERVER['HTTP_ACCEPT'] ?? '', 'application/json');
+
+function respond(int $status, string $message, bool $asJson): never
+{
+    http_response_code($status);
+
+    if ($asJson) {
+        header('Content-Type: application/json; charset=utf-8');
+        echo json_encode(['ok' => $status < 400, 'message' => $message], JSON_UNESCAPED_SLASHES);
+        exit;
+    }
+
+    header('Content-Type: text/plain; charset=utf-8');
+    echo $message;
+    exit;
+}
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    http_response_code(405);
-    exit('Invalid request.');
+    header('Allow: POST');
+    respond(405, 'Invalid request.', $wantsJson);
+}
+
+if (trim((string) ($_POST['website'] ?? '')) !== '') {
+    respond(200, 'Thank you! Your enquiry has been submitted successfully.', $wantsJson);
 }
 
 // Receive form data
@@ -22,20 +44,17 @@ if (
     empty($mobile) ||
     $consent !== 1
 ) {
-    http_response_code(400);
-    exit('Please complete all required fields.');
+    respond(400, 'Please complete all required fields.', $wantsJson);
 }
 
 // Validate email
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    http_response_code(400);
-    exit('Invalid email address.');
+    respond(400, 'Please enter a valid email address.', $wantsJson);
 }
 
 // Validate phone number
 if (!preg_match('/^[0-9+\-\s]{7,20}$/', $mobile)) {
-    http_response_code(400);
-    exit('Invalid phone number.');
+    respond(400, 'Please enter a valid phone number.', $wantsJson);
 }
 
 // Validate field lengths
@@ -44,8 +63,7 @@ if (
     strlen($email) > 150 ||
     strlen($message) > 10000
 ) {
-    http_response_code(400);
-    exit('Input exceeds the allowed length.');
+    respond(400, 'One or more fields exceed the allowed length.', $wantsJson);
 }
 
 // Validate selected service
@@ -57,11 +75,11 @@ $allowed_services = [
 ];
 
 if (!in_array($service, $allowed_services, true)) {
-    http_response_code(400);
-    exit('Invalid service selected.');
+    respond(400, 'Please select a valid service.', $wantsJson);
 }
 
 try {
+    require __DIR__ . '/../config/connection.php';
 
     $stmt = $conn->prepare(
         "INSERT INTO contact_leads
@@ -84,13 +102,12 @@ try {
     $stmt->close();
     $conn->close();
 
-    echo "Thank you! Your enquiry has been submitted successfully.";
+    respond(200, 'Thank you! Your enquiry has been submitted successfully.', $wantsJson);
 
 } catch (mysqli_sql_exception $e) {
 
     error_log($e->getMessage());
 
-    http_response_code(500);
-    echo "Something went wrong. Please try again.";
+    respond(500, 'We could not save your enquiry. Please call or email us instead.', $wantsJson);
 
 }

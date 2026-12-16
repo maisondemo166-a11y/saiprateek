@@ -57,17 +57,11 @@ if (isset($_SERVER['SCRIPT_FILENAME']) && realpath($_SERVER['SCRIPT_FILENAME']) 
     </div>
   </div>
 </section>
-<section class="relative h-[442px] w-full overflow-hidden bg-black font-[Inter,sans-serif]">
-  <!-- Background image + dark overlay -->
-  <img
-    src="/public/images/home-hero-construction.png"
-    alt=""
-    class="absolute inset-0 h-full w-full object-cover object-[center_58%]"
-    width="1280"
-    height="720"
-    loading="lazy"
-    aria-hidden="true"
-  />
+<section
+  class="relative h-[442px] w-full overflow-hidden bg-black font-[Inter,sans-serif]"
+  style="background-image: url('/public/images/home-hero-construction.png'); background-size: cover; background-position: center 58%; background-repeat: no-repeat; background-attachment: fixed;"
+>
+  <!-- Fixed cover background + dark overlay -->
   <div class="absolute inset-0 bg-black/30"></div>
 
   <div class="relative mx-auto flex h-full max-w-[1280px] flex-col items-center justify-center px-4 text-center md:px-[120px]">

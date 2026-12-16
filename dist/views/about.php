@@ -67,7 +67,7 @@
   <div class="mx-auto grid max-w-[1280px] grid-cols-1 items-stretch gap-0 px-4 py-16 md:grid-cols-2 md:px-[120px] md:py-20">
     <div class="relative min-h-[420px] overflow-hidden bg-[#E8E8E8] md:min-h-[560px]">
       <img
-        src="/src/images/Prafulla%20Kumar%20Sahoo.jpg"
+        src="/src/images/prafulla_kumar_sahoo.jpg"
         alt="Prafulla Kumar Sahoo, Managing Director of Sai Prateek Constructions"
         class="absolute inset-0 h-full w-full object-cover object-top"
         width="1600"

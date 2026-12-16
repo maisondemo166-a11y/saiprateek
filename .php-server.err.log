@@ -1615,3 +1615,130 @@
 [Wed Dec 16 14:35:56 2026] 127.0.0.1:61378 [200]: GET /public/images/about.jpg
 [Wed Dec 16 14:35:56 2026] 127.0.0.1:54464 Closing
 [Wed Dec 16 14:35:56 2026] 127.0.0.1:61378 Closing
+[Wed Dec 16 16:09:18 2026] 127.0.0.1:61184 Accepted
+[Wed Dec 16 16:09:18 2026] 127.0.0.1:55365 Accepted
+[Wed Dec 16 16:09:18 2026] 127.0.0.1:61184 [200]: GET /src/images/RUDRAPUR_ELEVETION.jpg
+[Wed Dec 16 16:09:18 2026] 127.0.0.1:63260 Accepted
+[Wed Dec 16 16:09:18 2026] 127.0.0.1:55365 [200]: GET /src/images/millenium_city_elevation.jpg
+[Wed Dec 16 16:09:18 2026] 127.0.0.1:63260 [200]: GET /src/images/farm_house_elevetion.jpeg
+[Wed Dec 16 16:09:18 2026] 127.0.0.1:63260 Closing
+[Wed Dec 16 16:09:18 2026] 127.0.0.1:55365 Closing
+[Wed Dec 16 16:09:18 2026] 127.0.0.1:61184 Closing
+[Wed Dec 16 16:16:19 2026] 127.0.0.1:63076 Accepted
+[Wed Dec 16 16:16:19 2026] 127.0.0.1:63076 [200]: GET /src/images/bansi_vihar.png
+[Wed Dec 16 16:16:19 2026] 127.0.0.1:63076 Closing
+[Wed Dec 16 16:16:21 2026] 127.0.0.1:61921 Accepted
+[Wed Dec 16 16:16:21 2026] 127.0.0.1:62258 Accepted
+[Wed Dec 16 16:16:21 2026] 127.0.0.1:62258 Closing
+[Wed Dec 16 16:16:22 2026] 127.0.0.1:61921 [200]: GET /src/images/Sai_Prateek_Construction_LOGO.png
+[Wed Dec 16 16:16:22 2026] 127.0.0.1:61921 Closing
+[Wed Dec 16 16:16:22 2026] 127.0.0.1:51188 Accepted
+[Wed Dec 16 16:16:22 2026] 127.0.0.1:55177 Accepted
+[Wed Dec 16 16:16:22 2026] 127.0.0.1:51188 [200]: GET /public/images/home-about-construction.png
+[Wed Dec 16 16:16:22 2026] 127.0.0.1:55177 [200]: GET /public/images/home-hero-construction.png
+[Wed Dec 16 16:16:22 2026] 127.0.0.1:55177 Closing
+[Wed Dec 16 16:16:22 2026] 127.0.0.1:51188 Closing
+[Wed Dec 16 16:16:25 2026] 127.0.0.1:57878 Accepted
+[Wed Dec 16 16:16:25 2026] 127.0.0.1:64820 Accepted
+[Wed Dec 16 16:16:25 2026] 127.0.0.1:64820 Closing
+[Wed Dec 16 16:16:25 2026] 127.0.0.1:54561 Accepted
+[Wed Dec 16 16:16:25 2026] 127.0.0.1:56474 Accepted
+[Wed Dec 16 16:16:25 2026] 127.0.0.1:57878 [200]: GET /src/images/Sai_Prateek_Construction_LOGO.png
+[Wed Dec 16 16:16:25 2026] 127.0.0.1:54561 [200]: GET /public/images/home-about-construction.png
+[Wed Dec 16 16:16:25 2026] 127.0.0.1:56474 [200]: GET /public/images/home-hero-construction.png
+[Wed Dec 16 16:16:25 2026] 127.0.0.1:57878 Closing
+[Wed Dec 16 16:16:25 2026] 127.0.0.1:56474 Closing
+[Wed Dec 16 16:16:25 2026] 127.0.0.1:54561 Closing
+[Wed Dec 16 16:16:29 2026] 127.0.0.1:56512 Accepted
+[Wed Dec 16 16:16:29 2026] 127.0.0.1:65434 Accepted
+[Wed Dec 16 16:16:29 2026] 127.0.0.1:56512 [200]: GET /public/images/banner.png
+[Wed Dec 16 16:16:29 2026] 127.0.0.1:65434 [200]: GET /public/images/rudrapur.png
+[Wed Dec 16 16:16:29 2026] 127.0.0.1:56512 Closing
+[Wed Dec 16 16:16:29 2026] 127.0.0.1:65434 Closing
+[Wed Dec 16 16:16:29 2026] 127.0.0.1:50038 Accepted
+[Wed Dec 16 16:16:29 2026] 127.0.0.1:50038 [200]: GET /public/images/millenium_city.png
+[Wed Dec 16 16:16:29 2026] 127.0.0.1:50038 Closing
+[Wed Dec 16 16:16:30 2026] 127.0.0.1:55348 Accepted
+[Wed Dec 16 16:16:30 2026] 127.0.0.1:55348 [200]: GET /public/images/farm_house.png
+[Wed Dec 16 16:16:30 2026] 127.0.0.1:55348 Closing
+[Wed Dec 16 16:16:30 2026] 127.0.0.1:61706 Accepted
+[Wed Dec 16 16:16:30 2026] 127.0.0.1:61706 [200]: GET /public/images/about.jpg
+[Wed Dec 16 16:16:30 2026] 127.0.0.1:61706 Closing
+[Wed Dec 16 16:21:25 2026] 127.0.0.1:55720 Accepted
+[Wed Dec 16 16:21:25 2026] 127.0.0.1:55720 [200]: GET /src/images/bansi_vihar.png
+[Wed Dec 16 16:21:25 2026] 127.0.0.1:55720 Closing
+[Wed Dec 16 16:47:30 2026] 127.0.0.1:49388 Accepted
+[Wed Dec 16 16:47:30 2026] 127.0.0.1:64105 Accepted
+[Wed Dec 16 16:47:30 2026] 127.0.0.1:49388 Closing
+[Wed Dec 16 16:47:30 2026] 127.0.0.1:64105 [200]: GET /src/images/Sai_Prateek_Construction_LOGO.png
+[Wed Dec 16 16:47:30 2026] 127.0.0.1:53010 Accepted
+[Wed Dec 16 16:47:30 2026] 127.0.0.1:64105 Closing
+[Wed Dec 16 16:47:30 2026] 127.0.0.1:53010 [200]: GET /public/images/home-hero-construction.png
+[Wed Dec 16 16:47:30 2026] 127.0.0.1:58795 Accepted
+[Wed Dec 16 16:47:30 2026] 127.0.0.1:58795 [200]: GET /public/images/home-about-construction.png
+[Wed Dec 16 16:47:30 2026] 127.0.0.1:53010 Closing
+[Wed Dec 16 16:47:30 2026] 127.0.0.1:58795 Closing
+[Wed Dec 16 16:47:33 2026] 127.0.0.1:57998 Accepted
+[Wed Dec 16 16:47:34 2026] 127.0.0.1:52653 Accepted
+[Wed Dec 16 16:47:34 2026] 127.0.0.1:57998 Closing
+[Wed Dec 16 16:47:34 2026] 127.0.0.1:52138 Accepted
+[Wed Dec 16 16:47:34 2026] 127.0.0.1:52997 Accepted
+[Wed Dec 16 16:47:34 2026] 127.0.0.1:52653 [200]: GET /src/images/Sai_Prateek_Construction_LOGO.png
+[Wed Dec 16 16:47:34 2026] 127.0.0.1:52138 [200]: GET /public/images/home-about-construction.png
+[Wed Dec 16 16:47:34 2026] 127.0.0.1:52997 [200]: GET /public/images/home-hero-construction.png
+[Wed Dec 16 16:47:34 2026] 127.0.0.1:52653 Closing
+[Wed Dec 16 16:47:34 2026] 127.0.0.1:52997 Closing
+[Wed Dec 16 16:47:34 2026] 127.0.0.1:52138 Closing
+[Wed Dec 16 16:47:35 2026] 127.0.0.1:55924 Accepted
+[Wed Dec 16 16:47:35 2026] 127.0.0.1:62062 Accepted
+[Wed Dec 16 16:47:43 2026] 127.0.0.1:62062 Closing
+[Wed Dec 16 16:47:43 2026] 127.0.0.1:60657 Accepted
+[Wed Dec 16 16:47:43 2026] 127.0.0.1:59130 Accepted
+[Wed Dec 16 16:47:43 2026] 127.0.0.1:55924 [200]: GET /public/images/blog1.png
+[Wed Dec 16 16:47:43 2026] 127.0.0.1:53788 Accepted
+[Wed Dec 16 16:47:43 2026] 127.0.0.1:60657 [200]: GET /public/images/blog2.png
+[Wed Dec 16 16:47:43 2026] 127.0.0.1:59130 [200]: GET /src/images/Sai_Prateek_Construction_LOGO.png
+[Wed Dec 16 16:47:43 2026] 127.0.0.1:53788 [200]: GET /public/images/blog3.png
+[Wed Dec 16 16:47:43 2026] 127.0.0.1:59130 Closing
+[Wed Dec 16 16:47:43 2026] 127.0.0.1:55924 Closing
+[Wed Dec 16 16:47:43 2026] 127.0.0.1:60657 Closing
+[Wed Dec 16 16:47:44 2026] 127.0.0.1:53788 Closing
+[Wed Dec 16 16:47:46 2026] 127.0.0.1:49959 Accepted
+[Wed Dec 16 16:47:46 2026] 127.0.0.1:54965 Accepted
+[Wed Dec 16 16:47:46 2026] 127.0.0.1:49959 Closing
+[Wed Dec 16 16:47:47 2026] 127.0.0.1:54965 [200]: GET /src/images/Sai_Prateek_Construction_LOGO.png
+[Wed Dec 16 16:47:47 2026] 127.0.0.1:59238 Accepted
+[Wed Dec 16 16:47:47 2026] 127.0.0.1:51419 Accepted
+[Wed Dec 16 16:47:47 2026] 127.0.0.1:54965 Closing
+[Wed Dec 16 16:47:47 2026] 127.0.0.1:63590 Accepted
+[Wed Dec 16 16:47:47 2026] 127.0.0.1:59238 [200]: GET /public/images/blog1.png
+[Wed Dec 16 16:47:47 2026] 127.0.0.1:51419 [200]: GET /public/images/blog2.png
+[Wed Dec 16 16:47:47 2026] 127.0.0.1:63590 [200]: GET /public/images/blog3.png
+[Wed Dec 16 16:47:47 2026] 127.0.0.1:59238 Closing
+[Wed Dec 16 16:47:47 2026] 127.0.0.1:51419 Closing
+[Wed Dec 16 16:47:47 2026] 127.0.0.1:63590 Closing
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:49715 Accepted
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:63109 Accepted
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:49715 Closing
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:63954 Accepted
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:60710 Accepted
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:63109 [200]: GET /src/images/Sai_Prateek_Construction_LOGO.png
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:63954 [200]: GET /public/images/blog2.png
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:60710 [200]: GET /public/images/blog1.png
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:61110 Accepted
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:61110 [200]: GET /public/images/blog3.png
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:63109 Closing
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:60710 Closing
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:63954 Closing
+[Wed Dec 16 16:47:49 2026] 127.0.0.1:61110 Closing
+[Wed Dec 16 16:47:55 2026] 127.0.0.1:54451 Accepted
+[Wed Dec 16 16:47:55 2026] 127.0.0.1:63125 Accepted
+[Wed Dec 16 16:47:55 2026] 127.0.0.1:54451 Closing
+[Wed Dec 16 16:47:55 2026] 127.0.0.1:63248 Accepted
+[Wed Dec 16 16:47:55 2026] 127.0.0.1:63125 [200]: GET /src/images/Sai_Prateek_Construction_LOGO.png
+[Wed Dec 16 16:47:55 2026] 127.0.0.1:63248 [200]: GET /public/images/home-about-construction.png
+[Wed Dec 16 16:47:55 2026] 127.0.0.1:63125 Closing
+[Wed Dec 16 16:47:55 2026] 127.0.0.1:56600 Accepted
+[Wed Dec 16 16:47:55 2026] 127.0.0.1:56600 [200]: GET /public/images/home-hero-construction.png
+[Wed Dec 16 16:47:55 2026] 127.0.0.1:63248 Closing
+[Wed Dec 16 16:47:55 2026] 127.0.0.1:56600 Closing

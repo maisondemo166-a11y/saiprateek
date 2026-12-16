@@ -143,7 +143,7 @@ if (isset($_SERVER['SCRIPT_FILENAME']) && realpath($_SERVER['SCRIPT_FILENAME']) 
     </div>
   </div>
 </section>
-<section class="w-full font-sans text-white bg-[#0b1a24] bg-[url('/cta_bg.png')] bg-cover bg-center bg-no-repeat">
+<section class="w-full font-sans text-white bg-[#0b1a24] bg-[url('/public/images/banner.png')] bg-cover bg-center bg-no-repeat">
   <div class="w-[1280px] max-w-full h-[442px] max-lg:h-auto mx-auto px-[120px] max-lg:px-8 max-sm:px-5 max-lg:py-20 pt-[126px] flex flex-col items-center text-center">
 
     <h2 class="font-bold text-[48px] leading-[58px] max-sm:text-4xl max-sm:leading-[44px]">

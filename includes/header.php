@@ -8,6 +8,7 @@ $navigationItems = [
     'about' => ['label' => 'About Us', 'href' => '/about'],
     'services' => ['label' => 'Services', 'href' => '/services'],
     'projects' => ['label' => 'Projects', 'href' => '/projects'],
+    'property' => ['label' => 'Properties', 'href' => '/property'],
     'gallery' => ['label' => 'Gallery', 'href' => '/gallery'],
     'blogs' => ['label' => 'Blogs', 'href' => '/blogs'],
 ];

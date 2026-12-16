@@ -427,3 +427,43 @@ if (enquiryDialog && enquiryOpen && enquiryClose && enquiryForm) {
     }
   });
 }
+
+const contactForm = document.querySelector('[data-contact-form]');
+
+if (contactForm) {
+  const submitButton = contactForm.querySelector('[data-contact-submit]');
+  const status = contactForm.querySelector('[data-contact-status]');
+
+  contactForm.addEventListener('submit', async (event) => {
+    event.preventDefault();
+
+    if (!contactForm.reportValidity()) return;
+
+    submitButton.disabled = true;
+    submitButton.textContent = 'Sending…';
+    status.className = 'mt-4 rounded-lg bg-slate-100 px-4 py-3 text-center text-base font-semibold text-slate-700';
+    status.textContent = 'Sending your enquiry…';
+
+    try {
+      const response = await fetch(contactForm.action, {
+        method: 'POST',
+        body: new FormData(contactForm),
+        headers: { Accept: 'application/json' },
+      });
+      const result = await response.json();
+
+      status.className = response.ok
+        ? 'mt-4 rounded-lg bg-emerald-50 px-4 py-3 text-center text-base font-semibold text-emerald-800'
+        : 'mt-4 rounded-lg bg-red-50 px-4 py-3 text-center text-base font-semibold text-red-800';
+      status.textContent = result.message || 'Unable to send your enquiry.';
+
+      if (response.ok) contactForm.reset();
+    } catch (error) {
+      status.className = 'mt-4 rounded-lg bg-red-50 px-4 py-3 text-center text-base font-semibold text-red-800';
+      status.textContent = 'We could not send your enquiry. Please call +91 80797 77555.';
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = 'Send Message';
+    }
+  });
+}

@@ -8,6 +8,7 @@ $navigationItems = [
     'about' => ['label' => 'About Us', 'href' => '/about'],
     'services' => ['label' => 'Services', 'href' => '/services'],
     'projects' => ['label' => 'Projects', 'href' => '/projects'],
+    'property' => ['label' => 'Properties', 'href' => '/property'],
     'gallery' => ['label' => 'Gallery', 'href' => '/gallery'],
     'blogs' => ['label' => 'Blogs', 'href' => '/blogs'],
 ];
@@ -21,8 +22,8 @@ $navigationItems = [
             aria-label="Sai Prateek Constructions home"
         >
             <img
-                class="h-[100px] w-[100px] object-contain"
-                src="/public/images/Sai_Prateek_logo.png"
+                class="h-[84px] w-[84px] object-contain"
+                src="/src/images/Sai_Prateek_Construction_LOGO.png"
                 alt="Sai Prateek Constructions"
                 width="84"
                 height="84"

@@ -43,6 +43,51 @@ $galleryProjects = [
             ['src' => '/public/images/rudrapur.png', 'alt' => 'Residential design reference from the Sai Prateek portfolio'],
         ],
     ],
+    [
+        'id' => 'sibansh-villa',
+        'name' => 'Sibansh Villa',
+        'type' => 'Private Villa',
+        'description' => 'A distinctive private villa combining an elegant contemporary elevation, well-planned living spaces, and durable residential construction.',
+        'images' => [
+            ['src' => '/src/images/sibansh_villa_2.jpg', 'alt' => 'Sibansh Villa residential project exterior'],
+        ],
+    ],
+    [
+        'id' => 'dps-land-with-building',
+        'name' => 'DPS Land with Building',
+        'type' => 'Land with Building',
+        'description' => 'A complete land-with-building development planned for practical use, efficient construction, lasting strength, and a refined architectural finish.',
+        'images' => [
+            ['src' => '/src/images/DPS.png', 'alt' => 'DPS land with building project exterior'],
+        ],
+    ],
+    [
+        'id' => 'nakhara-heights',
+        'name' => 'Nakhara Heights',
+        'type' => 'Residential Development',
+        'description' => 'A modern residential project designed with a strong visual identity, functional spaces, quality materials, and comfortable urban living in mind.',
+        'images' => [
+            ['src' => '/src/images/nakhara_heights.jpg', 'alt' => 'Nakhara Heights residential project exterior'],
+        ],
+    ],
+    [
+        'id' => 'bansi-vihar-land-with-building',
+        'name' => 'Bansi Vihar Land with Building',
+        'type' => 'Land with Building',
+        'description' => 'A thoughtfully executed land-with-building project featuring practical planning, contemporary details, and dependable construction quality.',
+        'images' => [
+            ['src' => '/src/images/bansi_vihar.png', 'alt' => 'Bansi Vihar land with building project exterior'],
+        ],
+    ],
+    [
+        'id' => 'rudrapur-1-land-with-building',
+        'name' => 'Rudrapur 1 Land with Building',
+        'type' => 'Land with Building',
+        'description' => 'A complete residential land-with-building project created around efficient layouts, solid structural work, and welcoming modern spaces.',
+        'images' => [
+            ['src' => '/src/images/rudrapur1.png', 'alt' => 'Rudrapur 1 land with building project exterior'],
+        ],
+    ],
 ];
 ?>
 
@@ -124,13 +169,23 @@ $galleryProjects = [
                                 <?php foreach ($project['images'] as $imageIndex => $image): ?>
                                     <?php
                                     $gridClass = match ($imageIndex) {
-                                        0 => 'col-span-2 row-span-2 sm:col-span-4 sm:row-span-2',
+                                        0 => count($project['images']) === 1
+                                            ? 'col-span-2 row-span-2 sm:col-span-6 sm:row-span-2'
+                                            : 'col-span-2 row-span-2 sm:col-span-4 sm:row-span-2',
                                         1, 2 => 'sm:col-span-2',
                                         3 => 'col-span-2 sm:col-span-6',
                                         default => 'sm:col-span-3',
                                     };
                                     ?>
-                                    <figure class="group relative m-0 overflow-hidden rounded-xl bg-slate-200 <?= $gridClass ?>">
+                                    <button
+                                        type="button"
+                                        class="group relative m-0 block cursor-zoom-in overflow-hidden rounded-xl bg-slate-200 text-left <?= $gridClass ?>"
+                                        aria-label="Open <?= htmlspecialchars($image['alt'], ENT_QUOTES, 'UTF-8') ?> in image viewer"
+                                        data-gallery-image
+                                        data-gallery-src="<?= htmlspecialchars($image['src'], ENT_QUOTES, 'UTF-8') ?>"
+                                        data-gallery-alt="<?= htmlspecialchars($image['alt'], ENT_QUOTES, 'UTF-8') ?>"
+                                        data-gallery-project="<?= htmlspecialchars($project['name'], ENT_QUOTES, 'UTF-8') ?>"
+                                    >
                                         <img
                                             class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                                             src="<?= htmlspecialchars($image['src'], ENT_QUOTES, 'UTF-8') ?>"
@@ -140,11 +195,11 @@ $galleryProjects = [
                                             <?= $imageIndex === 0 ? '' : 'loading="lazy"' ?>
                                         >
                                         <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-80 transition group-hover:opacity-100" aria-hidden="true"></div>
-                                        <figcaption class="absolute bottom-3 left-3 right-3 flex items-end justify-between text-white sm:bottom-4 sm:left-4 sm:right-4">
+                                        <span class="absolute bottom-3 left-3 right-3 flex items-end justify-between text-white sm:bottom-4 sm:left-4 sm:right-4">
                                             <span class="text-sm font-semibold">View <?= str_pad((string) ($imageIndex + 1), 2, '0', STR_PAD_LEFT) ?></span>
-                                            <span class="flex h-8 w-8 items-center justify-center rounded-full border border-white/50 bg-black/25 text-sm backdrop-blur-sm" aria-hidden="true">&nearr;</span>
-                                        </figcaption>
-                                    </figure>
+                                            <span class="flex h-8 w-8 items-center justify-center rounded-full border border-white/50 bg-black/25 text-lg backdrop-blur-sm" aria-hidden="true">&#128269;</span>
+                                        </span>
+                                    </button>
                                 <?php endforeach; ?>
                             </div>
                         </article>
@@ -154,6 +209,56 @@ $galleryProjects = [
         </div>
     </div>
 </section>
+
+<dialog
+    class="m-auto w-[min(94vw,1280px)] max-w-none overflow-visible border-0 bg-transparent p-0 text-white outline-none"
+    aria-labelledby="gallery-lightbox-title"
+    data-gallery-lightbox
+>
+    <div class="relative flex max-h-[92vh] min-h-[300px] flex-col overflow-hidden rounded-2xl bg-black/90 shadow-2xl">
+        <h2 id="gallery-lightbox-title" class="sr-only">Project image viewer</h2>
+
+        <button
+            type="button"
+            class="absolute right-3 top-3 z-20 flex h-11 w-11 items-center justify-center rounded-full border border-white/30 bg-black/60 text-3xl leading-none text-white backdrop-blur-sm transition hover:bg-[#ff8200] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-orange-300/50 sm:right-5 sm:top-5"
+            aria-label="Close image viewer"
+            data-gallery-lightbox-close
+        >&times;</button>
+
+        <div class="relative flex min-h-0 flex-1 items-center justify-center px-3 pb-2 pt-16 sm:px-20 sm:pt-5">
+            <img
+                class="max-h-[76vh] max-w-full select-none object-contain"
+                src=""
+                alt=""
+                width="1600"
+                height="1000"
+                data-gallery-lightbox-image
+            >
+
+            <button
+                type="button"
+                class="absolute left-2 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-black/60 text-4xl leading-none text-white backdrop-blur-sm transition hover:bg-[#ff8200] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-orange-300/50 disabled:cursor-not-allowed disabled:opacity-30 sm:left-5"
+                aria-label="Previous image"
+                data-gallery-lightbox-prev
+            >&#8249;</button>
+
+            <button
+                type="button"
+                class="absolute right-2 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-black/60 text-4xl leading-none text-white backdrop-blur-sm transition hover:bg-[#ff8200] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-orange-300/50 disabled:cursor-not-allowed disabled:opacity-30 sm:right-5"
+                aria-label="Next image"
+                data-gallery-lightbox-next
+            >&#8250;</button>
+        </div>
+
+        <div class="flex items-center justify-between gap-4 border-t border-white/15 px-5 py-4 sm:px-8">
+            <div class="min-w-0">
+                <p class="m-0 truncate text-sm font-bold text-white" data-gallery-lightbox-project></p>
+                <p class="m-0 mt-1 truncate text-xs text-white/70" data-gallery-lightbox-caption></p>
+            </div>
+            <p class="m-0 shrink-0 text-sm font-bold text-[#ffb15c]" data-gallery-lightbox-counter></p>
+        </div>
+    </div>
+</dialog>
 
 <section class="bg-[#070b33] px-5 py-14 font-sans text-white">
     <div class="mx-auto flex w-full max-w-[1040px] flex-col items-start justify-between gap-7 md:flex-row md:items-center">

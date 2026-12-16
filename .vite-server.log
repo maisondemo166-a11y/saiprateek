@@ -26,3 +26,18 @@
 1:27:24 pm [vite] (client) hmr update /src/css/app.css
 1:30:00 pm [vite] (client) hmr update /src/css/app.css
 1:30:01 pm [vite] (client) page reload src/js/app.js
+4:12:07 pm [vite] (client) hmr update /src/css/app.css
+4:12:09 pm [vite] (client) hmr update /src/css/app.css
+4:13:23 pm [vite] (client) hmr update /src/css/app.css
+4:14:53 pm [vite] (client) hmr update /src/css/app.css
+4:16:21 pm [vite] (client) hmr update /src/css/app.css
+4:16:23 pm [vite] (client) hmr update /src/css/app.css
+4:16:25 pm [vite] (client) hmr update /src/css/app.css
+4:16:25 pm [vite] (client) page reload src/js/app.js
+4:16:41 pm [vite] (client) hmr update /src/css/app.css
+4:17:25 pm [vite] (client) hmr update /src/css/app.css
+4:18:58 pm [vite] vite.config.js changed, restarting server...
+4:18:59 pm [vite] (client) Re-optimizing dependencies because vite config has changed
+4:19:00 pm [vite] server restarted.
+
+  ➜  Local:   http://127.0.0.1:5173/

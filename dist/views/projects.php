@@ -9,7 +9,7 @@ if (isset($_SERVER['SCRIPT_FILENAME']) && realpath($_SERVER['SCRIPT_FILENAME']) 
 $projects = [
     [
         'id' => 'rudrapur',
-        'name' => 'Rudrapur',
+        'name' => 'Rudrapur Land with building ',
         'type' => 'Residential Development',
         'image' => '/public/images/rudrapur.png',
         'alt' => 'Rudrapur residential construction project by Sai Prateek Constructions',
@@ -25,11 +25,51 @@ $projects = [
     ],
     [
         'id' => 'farm-house',
-        'name' => 'Farm House',
+        'name' => 'Farm House Land with building ',
         'type' => 'Private Residence',
         'image' => '/public/images/farm_house.png',
         'alt' => 'Farm House private residence project by Sai Prateek Constructions',
         'description' => 'A peaceful private retreat designed around open spaces, natural surroundings, lasting comfort, and reliable construction quality.',
+    ],
+    [
+        'id' => 'sibansh-villa',
+        'name' => 'Sibansh Villa',
+        'type' => 'Private Villa',
+        'image' => '/src/images/sibansh_villa_2.jpg',
+        'alt' => 'Sibansh Villa residential project by Sai Prateek Constructions',
+        'description' => 'A distinctive private villa combining an elegant contemporary elevation, well-planned living spaces, and durable residential construction.',
+    ],
+    [
+        'id' => 'dps-land-with-building',
+        'name' => 'DPS Land with Building',
+        'type' => 'Land with Building',
+        'image' => '/src/images/DPS.png',
+        'alt' => 'DPS land with building project by Sai Prateek Constructions',
+        'description' => 'A complete land-with-building development planned for practical use, efficient construction, lasting strength, and a refined architectural finish.',
+    ],
+    [
+        'id' => 'nakhara-heights',
+        'name' => 'Nakhara Heights',
+        'type' => 'Residential Development',
+        'image' => '/src/images/nakhara_heights.jpg',
+        'alt' => 'Nakhara Heights residential project by Sai Prateek Constructions',
+        'description' => 'A modern residential project designed with a strong visual identity, functional spaces, quality materials, and comfortable urban living in mind.',
+    ],
+    [
+        'id' => 'bansi-vihar-land-with-building',
+        'name' => 'Bansi Vihar Land with Building',
+        'type' => 'Land with Building',
+        'image' => '/src/images/bansi_vihar.png',
+        'alt' => 'Bansi Vihar land with building project by Sai Prateek Constructions',
+        'description' => 'A thoughtfully executed land-with-building project featuring practical planning, contemporary details, and dependable construction quality.',
+    ],
+    [
+        'id' => 'rudrapur-1-land-with-building',
+        'name' => 'Rudrapur 1 Land with Building',
+        'type' => 'Land with Building',
+        'image' => '/src/images/rudrapur1.png',
+        'alt' => 'Rudrapur 1 land with building project by Sai Prateek Constructions',
+        'description' => 'A complete residential land-with-building project created around efficient layouts, solid structural work, and welcoming modern spaces.',
     ],
 ];
 ?>
